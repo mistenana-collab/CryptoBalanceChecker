@@ -3,3 +3,4 @@ requests
 colorama
 tronpy
 mnemonic
+bip-utils
