@@ -34,7 +34,7 @@ TRON_USDT = "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t"
 
 TRONGRID_API_KEY = os.getenv("TRONGRID_API_KEY")
 
-HIGH_BALANCE_FILE = "high_balance_wallets.txt"
+HIGH_BALANCE_FILE = "/data/high_balance_wallets.txt"
 
 init(autoreset=True)
 
